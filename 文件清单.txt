@@ -1,3 +1,5 @@
+.gitattributes
+.gitignore
 README.md
 arcade/2048/LICENSE.txt
 arcade/2048/favicon.ico
@@ -68,6 +70,9 @@ assets/screen.css
 assets/sculpt.js
 assets/shading.js
 assets/spin.js
+deploy/README.md
+deploy/nginx.conf
+deploy/publish.sh
 index.html
 tests/http-black-tapped.jpg
 tests/http-desktop-lobby.jpg
@@ -84,6 +89,7 @@ tests/results.json
 tests/test-arcade-play.cjs.txt
 tests/test-arcade.cjs.txt
 tests/test-portfolio.cjs.txt
+tools/verify.py
 使用说明.md
 文件清单.txt
 验收记录.md
