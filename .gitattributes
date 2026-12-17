@@ -1,0 +1,3 @@
+# Preserve bundled upstream games byte-for-byte on Windows and Linux.
+* -text
+*.sh text eol=lf
