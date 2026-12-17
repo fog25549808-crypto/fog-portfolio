@@ -1,0 +1,96 @@
+[
+  {
+    "mode": "file",
+    "game": "packabunchas",
+    "modes": [
+      "CLASSIC",
+      "PENTA",
+      "MIX",
+      "KIDS",
+      "EZPZ"
+    ],
+    "drag": true,
+    "rotation": true,
+    "state": {
+      "state": "game",
+      "gameStarted": true,
+      "pieces": 4
+    }
+  },
+  {
+    "mode": "file",
+    "game": "black-hole-square",
+    "storage": {
+      "packabunchas_currentGameMode": "0",
+      "packabunchas_storyState": "1",
+      "packabunchas_polyLeft": "13",
+      "Black Hole Square Data": "{\"current\":2}"
+    }
+  },
+  {
+    "mode": "file",
+    "game": "shuttledeck",
+    "input": "touch start, liftoff, card area",
+    "errors": []
+  },
+  {
+    "mode": "file",
+    "game": "space-garden",
+    "old": {
+      "x": 10762.300000000008,
+      "y": 6780
+    },
+    "now": {
+      "x": 10912.900000000009,
+      "y": 6780
+    },
+    "errors": []
+  },
+  {
+    "mode": "http",
+    "game": "packabunchas",
+    "modes": [
+      "CLASSIC",
+      "PENTA",
+      "MIX",
+      "KIDS",
+      "EZPZ"
+    ],
+    "drag": true,
+    "rotation": true,
+    "state": {
+      "state": "game",
+      "gameStarted": true,
+      "pieces": 4
+    }
+  },
+  {
+    "mode": "http",
+    "game": "black-hole-square",
+    "storage": {
+      "packabunchas_currentGameMode": "0",
+      "packabunchas_storyState": "1",
+      "packabunchas_polyLeft": "13",
+      "Black Hole Square Data": "{\"current\":2}"
+    }
+  },
+  {
+    "mode": "http",
+    "game": "shuttledeck",
+    "input": "touch start, liftoff, card area",
+    "errors": []
+  },
+  {
+    "mode": "http",
+    "game": "space-garden",
+    "old": {
+      "x": 10762.200000000008,
+      "y": 6780
+    },
+    "now": {
+      "x": 10905.800000000008,
+      "y": 6780
+    },
+    "errors": []
+  }
+]

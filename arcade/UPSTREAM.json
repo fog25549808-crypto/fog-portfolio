@@ -1,0 +1,219 @@
+{
+  "downloaded": "2026-12-17",
+  "archives": {
+    "arikwex__space-js13k2021": "8dd63e70e85c6496e59179be8ce728e2f8c85671240ce1a3b064efd5e3c9f15e",
+    "gabrielecirulli__2048": "99fda0075787f95a64382a5aaabe980315f6f68d2c32082c6238b82fc96fbbce",
+    "js13kGames__black-hole-square": "0834a80824443575367dbc5ca8948422f30aa71034fb770e06b8e86c87c0b633",
+    "js13kGames__packabunchas": "e9b61570468fb96432b5dbea81886d337d207add76a60dab58f48365c42e8523",
+    "js13kGames__shuttledeck": "5ecdf81066f02f8a13b233eb1a25c2a7af09106bfa90caae27f8179170a2b0bc",
+    "js13kGames__Space-Garden": "c07894443918c5bbf938b639b6ff73951c30218873e1af6cba49ca15529d970f",
+    "Quinten__black-hole-square": "24aecead112727864420624e77c407ffa8a5668851edb3566d8adc48cfb9cd26"
+  },
+  "files": [
+    {
+      "file": "arcade/2048/index.html",
+      "source": "gabrielecirulli/2048/index.html",
+      "sha256": "7a76f74c23aeb8ee6af73ff796343834b82f75271a610b7174a8ea6707cc8c77"
+    },
+    {
+      "file": "arcade/2048/favicon.ico",
+      "source": "gabrielecirulli/2048/favicon.ico",
+      "sha256": "392935e5853c28b5cd4ebd9ee2fc06bcfd87523c1e4bf059d948dcd0b5708b00"
+    },
+    {
+      "file": "arcade/2048/LICENSE.txt",
+      "source": "gabrielecirulli/2048/LICENSE.txt",
+      "sha256": "57e12c39a6ad9d98b2e451065bfdfbd15fc9e0c2ed3bf4dc1d09acab41ff02fc"
+    },
+    {
+      "file": "arcade/2048/js/animframe_polyfill.js",
+      "source": "gabrielecirulli/2048/js/animframe_polyfill.js",
+      "sha256": "b97db8f8973c6c883d415e376f15ba657971e5704c8ecfd62e62a9adfec2792e"
+    },
+    {
+      "file": "arcade/2048/js/application.js",
+      "source": "gabrielecirulli/2048/js/application.js",
+      "sha256": "5fc43863225b371c458615ef431fac73003546f437aa32026641de48817bd27a"
+    },
+    {
+      "file": "arcade/2048/js/bind_polyfill.js",
+      "source": "gabrielecirulli/2048/js/bind_polyfill.js",
+      "sha256": "90e671a58a24122ffac4fc28b9a967a3769398c906c348568bf731118d7fdf52"
+    },
+    {
+      "file": "arcade/2048/js/classlist_polyfill.js",
+      "source": "gabrielecirulli/2048/js/classlist_polyfill.js",
+      "sha256": "6abb09a37567fb3735e95d7096d30a01190a8eee016c781d51ae6b8b037261cd"
+    },
+    {
+      "file": "arcade/2048/js/game_manager.js",
+      "source": "gabrielecirulli/2048/js/game_manager.js",
+      "sha256": "b02baa6b75f8c8cad8606e680b6f73b7c843c61e3a643ee48410022499a649f0"
+    },
+    {
+      "file": "arcade/2048/js/grid.js",
+      "source": "gabrielecirulli/2048/js/grid.js",
+      "sha256": "169428f5ff7f726c38112fcf1c918028cbca3a1d9f9239838fbc7eb4396b9f9a"
+    },
+    {
+      "file": "arcade/2048/js/html_actuator.js",
+      "source": "gabrielecirulli/2048/js/html_actuator.js",
+      "sha256": "67b796d4f640b927e517b2281f8230c4f65c08b07558001e2c0dc9ea2e2145cf"
+    },
+    {
+      "file": "arcade/2048/js/keyboard_input_manager.js",
+      "source": "gabrielecirulli/2048/js/keyboard_input_manager.js",
+      "sha256": "7d579ab5b67dddf339cf28a7d06e4e24eca08b0187204ce352d67c49ae1e48de"
+    },
+    {
+      "file": "arcade/2048/js/local_storage_manager.js",
+      "source": "gabrielecirulli/2048/js/local_storage_manager.js",
+      "sha256": "8e12c6a9aa34097c0b634b1f6690da091b1b4ac158ff914097a8ac83c86b5bc6"
+    },
+    {
+      "file": "arcade/2048/js/tile.js",
+      "source": "gabrielecirulli/2048/js/tile.js",
+      "sha256": "13699e51d62179a6d36874108831a29901a98d6e11329918e64cfb5ee82d58e3"
+    },
+    {
+      "file": "arcade/2048/style/fonts/clear-sans.css",
+      "source": "gabrielecirulli/2048/style/fonts/clear-sans.css",
+      "sha256": "ada5fc5f508d57bf4f8d32ac354f1ebfc25b75c991948aa920f9d25defea5307"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Bold-webfont.eot",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Bold-webfont.eot",
+      "sha256": "820a4c29047173d9284d9cdba13e8c2788b76b06cf2efb7b3d2841966a11b2c5"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Bold-webfont.svg",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Bold-webfont.svg",
+      "sha256": "a669c919329969e1538d8bce550d37495587be1aceb587242eac901f4abaae36"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Bold-webfont.woff",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Bold-webfont.woff",
+      "sha256": "b16e36cc53aa72023c67ab31c38290de77905dd2285f331189b2236100b8f849"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Light-webfont.eot",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Light-webfont.eot",
+      "sha256": "77ef51b080b166fcf499df857408a5ba77acc5289053a8684d152aa0a2741e06"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Light-webfont.svg",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Light-webfont.svg",
+      "sha256": "5080487cca23fe9b6dae38256b7b4f6ff714e91861ccb9f01c43b9ef84069f71"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Light-webfont.woff",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Light-webfont.woff",
+      "sha256": "465697ff07395574f9771970ca020bf64019dfbd96c2c64ba419c5d074336d90"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Regular-webfont.eot",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Regular-webfont.eot",
+      "sha256": "4d1fe136c3c876669fbfb56c419ca7d875bce3c133999021b67588520d98963d"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Regular-webfont.svg",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Regular-webfont.svg",
+      "sha256": "5d7fbc7adb4b5909809d02e48db0981c11ff99981b9e2bdecbca51d90cb057b3"
+    },
+    {
+      "file": "arcade/2048/style/fonts/ClearSans-Regular-webfont.woff",
+      "source": "gabrielecirulli/2048/style/fonts/ClearSans-Regular-webfont.woff",
+      "sha256": "8c94cd2fdc93f5a86f1761c0ce14bb695f20e16dc1a585ccad7f0289bd3dbc76"
+    },
+    {
+      "file": "arcade/2048/style/helpers.scss",
+      "source": "gabrielecirulli/2048/style/helpers.scss",
+      "sha256": "4ff6b7bd784c8c914f3a62be3c492e276b36ad4bf47170d74247234e6920bdc5"
+    },
+    {
+      "file": "arcade/2048/style/main.css",
+      "source": "gabrielecirulli/2048/style/main.css",
+      "sha256": "2e0fd51d6950afe1cb0af861f92b9d01111e56b825aa46de9475e8afa1a13f1b"
+    },
+    {
+      "file": "arcade/2048/style/main.scss",
+      "source": "gabrielecirulli/2048/style/main.scss",
+      "sha256": "197c634a51c1b8063515d18e628e22c85d6a6f75c78f8e63f911c6234d6aabe6"
+    },
+    {
+      "file": "arcade/2048/meta/apple-touch-icon.png",
+      "source": "gabrielecirulli/2048/meta/apple-touch-icon.png",
+      "sha256": "d7b9d5872e420480a4b93134b095dbbe8f035fdf9ec2154971bc28e0a4d897b2"
+    },
+    {
+      "file": "arcade/2048/meta/apple-touch-startup-image-640x1096.png",
+      "source": "gabrielecirulli/2048/meta/apple-touch-startup-image-640x1096.png",
+      "sha256": "76eede71ed7b0fdf2995352fd685498a70cbb9109fb09fd693ef79e6f2cee6a6"
+    },
+    {
+      "file": "arcade/2048/meta/apple-touch-startup-image-640x920.png",
+      "source": "gabrielecirulli/2048/meta/apple-touch-startup-image-640x920.png",
+      "sha256": "a5c99e300ae48deec8a3d7e8598093ee60747d094ba6ad8d8f5e0c910afcd694"
+    },
+    {
+      "file": "arcade/packabunchas/index.html",
+      "source": "js13kGames/packabunchas/index.html",
+      "sha256": "258fcff5b4fb2ad0a61ddf1ed1eaac521d51cd752d357e206d17188191fb1ed9"
+    },
+    {
+      "file": "arcade/packabunchas/game.js",
+      "source": "js13kGames/packabunchas/game.js",
+      "sha256": "120022f7676bc060b58c8ae8e53ed155952d8e8b1b0a53a0e379ca879eb36eab"
+    },
+    {
+      "file": "arcade/packabunchas/LICENSE",
+      "source": "js13kGames/packabunchas/LICENSE",
+      "sha256": "d655211d95e898fbe34991f52377dc62d08a935dbaafc00f766a538ec37c2ca5"
+    },
+    {
+      "file": "arcade/black-hole-square/icon.png",
+      "source": "js13kGames/black-hole-square/public/icon.png",
+      "sha256": "98c627e5d87eb3534e42b2e1955d2540ebf42ee56fad8fb8d96723035bbdf1cb"
+    },
+    {
+      "file": "arcade/black-hole-square/index.html",
+      "source": "js13kGames/black-hole-square/public/index.html",
+      "sha256": "d989d1ac65f27951de70a737deae6eb7b3fec729ad67522d2fa1e339175c1328"
+    },
+    {
+      "file": "arcade/black-hole-square/manifest.json",
+      "source": "js13kGames/black-hole-square/public/manifest.json",
+      "sha256": "2695efe15b2d2c100edb06f78bc8abd9dd417cc71e23f0809466898e487f5272"
+    },
+    {
+      "file": "arcade/black-hole-square/sw.js",
+      "source": "js13kGames/black-hole-square/public/sw.js",
+      "sha256": "4c8893601efe33048769cf901cfc081bbe29f6d3f478be6c33acaea44a63e423"
+    },
+    {
+      "file": "arcade/black-hole-square/LICENSE",
+      "source": "Quinten/black-hole-square/LICENSE",
+      "sha256": "1ac9a90e63439c672e6cf3c0561d88ef779788307051baf95496ed53f9a9b868"
+    },
+    {
+      "file": "arcade/shuttledeck/index.html",
+      "source": "js13kGames/shuttledeck/index.html",
+      "sha256": "316c93370bdd7a7b02d0e25eeff756f75528f9635be15d40208a27fc5964fb6d"
+    },
+    {
+      "file": "arcade/shuttledeck/LICENSE",
+      "source": "arikwex/space-js13k2021/LICENSE",
+      "sha256": "19a119f45da6b7215e54b3e3ea5ff75d3b7634323bb641ba672423b3d4bfaa08"
+    },
+    {
+      "file": "arcade/space-garden/index.html",
+      "source": "js13kGames/Space-Garden/docs/index.html",
+      "sha256": "306810945bf0938bc04680fdf810cca68e2dfb7c74abd27a360a291292c913cd"
+    },
+    {
+      "file": "arcade/space-garden/LICENSE",
+      "source": "js13kGames/Space-Garden/LICENSE",
+      "sha256": "611bdf9062c31e6e2d278955d73b6011526eed16097d9810b16329cc3f44d955"
+    }
+  ]
+}

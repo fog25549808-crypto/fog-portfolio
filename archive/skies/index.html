@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="唐伟的交互作品集。专注计时、冒泡排序、配色实验，以及三幅用代码画出的风景。">
+  <meta name="theme-color" content="#0b0b0e">
+  <title>唐伟 Tang Wei — FOG / 交互作品集</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/eclipse.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="core.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="mark" viewBox="0 0 52 34"><path d="M9 0h43l-5 9H4Zm-1 13h34l-5 9H16L9 34H0l8-14H4Z" fill="currentColor" stroke="none"/><circle cx="39" cy="29" r="5" fill="var(--flare)" stroke="none"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path d="M8 21v-3c-4 1-4-2-6-2m14 5v-3c0-1-.3-1.7-1-2 3.4-.5 6-1.7 6-6 0-1.4-.5-2.6-1.5-3.6.3-1.2.3-2.3-.1-3.4-1.5 0-3 .6-4.2 1.4-2.1-.5-4.3-.5-6.4 0C7.6 3.6 6.1 3 4.6 3c-.4 1.1-.4 2.2-.1 3.4C3.5 7.4 3 8.6 3 10c0 4.3 2.6 5.5 6 6-.7.3-1 1-1 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="header">
+    <div class="shell bar">
+      <a class="brand" href="#home" aria-label="FOG 唐伟，返回首页"><svg><use href="#mark"/></svg>FOG</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#home" class="current">首页</a><a href="#work">作品</a><a href="#about">关于</a><a href="#notes">手记</a><a href="#contact">联系</a>
+      </nav>
+      <div class="tools">
+        <button id="theme-toggle" aria-label="切换为浅色主题" title="切换主题"><svg><use href="#sun"/></svg><svg viewBox="0 0 24 24"><path d="M21 14a9 9 0 0 1-11-11A9.1 9.1 0 1 0 21 14Z"/></svg></button>
+        <button id="command-trigger" aria-label="打开命令面板" title="搜索与快速跳转"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><kbd>Ctrl K</kbd></button>
+        <button id="menu" aria-label="展开导航" aria-expanded="false" aria-controls="mobile-links"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+      </div>
+    </div>
+    <nav id="mobile-links" aria-label="移动端导航" hidden><a href="#home">首页</a><a href="#work">作品</a><a href="#about">关于</a><a href="#notes">手记</a><a href="#contact">联系</a></nav>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="skies" aria-hidden="true">
+        <img class="active" src="assets/eclipse.webp" alt="" fetchpriority="high">
+        <img src="assets/orbit.webp" alt="" fetchpriority="low">
+        <img src="assets/aurora.webp" alt="" fetchpriority="low">
+      </div>
+      <div class="shell intro">
+        <div class="overline mono"><span class="signal"></span> PERSONAL PORTFOLIO <em>/</em> 2026</div>
+        <h1 id="name">唐伟<span>.</span></h1>
+        <div class="roman" lang="en">TANG WEI</div>
+        <p>计算机科学与技术<span></span>前端开发与交互设计</p>
+        <div class="hero-actions">
+          <a href="#work" class="button button-primary">探索作品 <svg class="down"><use href="#arrow"/></svg></a>
+          <a href="https://github.com/fog25549808-crypto" target="_blank" rel="noopener noreferrer" class="git-link"><svg><use href="#git"/></svg>GitHub<svg class="up-right"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="shell hero-floor">
+        <a class="scroll mono" href="#work"><i></i> SCROLL TO EXPLORE</a>
+        <div class="scene" role="group" aria-label="切换封面风景">
+          <div class="readout" aria-live="polite" aria-atomic="true">
+            <span class="mono" id="scene-number">01</span><span class="track"><i></i></span><span class="mono">03</span>
+            <span id="scene-name">日食</span>
+          </div>
+          <button id="prev" aria-label="上一幅风景"><svg><use href="#arrow"/></svg></button>
+          <button id="next" aria-label="下一幅风景"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="shell section" id="work" aria-labelledby="works">
+      <div class="section-head">
+        <div><div class="kicker mono">01 &nbsp; / &nbsp; SELECTED WORKS</div><h2 id="works">精选作品<sup>03</sup></h2></div>
+        <div class="filters" role="group" aria-label="作品分类">
+          <button class="filter active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter" data-filter="tool" aria-pressed="false">效率工具</button>
+          <button class="filter" data-filter="experiment" aria-pressed="false">交互实验</button>
+        </div>
+      </div>
+      <div class="cards">
+        <article class="project-card" data-category="tool">
+          <button class="project-open" data-project="focus" aria-label="体验 Focus 专注计时器">
+            <span class="art focus-art" aria-hidden="true">
+              <span class="dial"><i></i><b>25:00</b><small>FOCUS</small></span>
+              <span class="caption mono">01 / TIME</span>
+            </span>
+            <span class="project-title">Focus <span>专注计时器</span><svg class="up-right"><use href="#arrow"/></svg></span>
+            <span class="project-copy">选一个时长，把这段时间留给一件事。</span>
+          </button>
+        </article>
+        <article class="project-card" data-category="experiment">
+          <button class="project-open" data-project="sort" aria-label="体验 Sort Lab 排序可视化">
+            <span class="art sort-art" aria-hidden="true">
+              <span class="columns"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="caption mono">02 / LOGIC</span>
+            </span>
+            <span class="project-title">Sort Lab <span>排序可视化</span><svg class="up-right"><use href="#arrow"/></svg></span>
+            <span class="project-copy">按下单步，看看两个相邻的数何时换位。</span>
+          </button>
+        </article>
+        <article class="project-card" data-category="experiment">
+          <button class="project-open" data-project="palette" aria-label="体验 Palette 配色实验室">
+            <span class="art palette-art" aria-hidden="true">
+              <span class="fan"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="caption mono">03 / COLOR</span>
+            </span>
+            <span class="project-title">Palette <span>配色实验室</span><svg class="up-right"><use href="#arrow"/></svg></span>
+            <span class="project-copy">锁住喜欢的一抹色彩，重新组合其余四格。</span>
+          </button>
+        </article>
+      </div>
+    </section>
+    <section class="shell section split" id="about" aria-labelledby="about-title">
+      <div><div class="kicker mono">02 &nbsp; / &nbsp; ABOUT ME</div><h2 id="about-title">关于我</h2></div>
+      <div class="bio">
+        <p class="lead">我是唐伟，计算机科学与技术专业的学生。<br>我喜欢把抽象的问题，做成可以动手试的网页。</p>
+        <p>如果把浏览器切到后台，倒计时还准吗？冒泡排序到底交换了几次？一组配色里，能不能只留下最喜欢的那一种？这三个小问题，分别成了这里的三件作品。</p>
+        <p>封面也是一次实验。把同一条山脊放在三种天空下，改变光线和色温，看看一个小小的背影能讲出几种故事。</p>
+        <div class="stack mono"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span></div>
+      </div>
+    </section>
+    <section class="shell section split" id="notes" aria-labelledby="notes-title">
+      <div><div class="kicker mono">03 &nbsp; / &nbsp; FIELD NOTES</div><h2 id="notes-title">开发手记</h2></div>
+      <div class="notes">
+        <details><summary><small>01</small>如何用代码画出一座山？<i></i></summary>
+          <p>从一条粗略的山脊线出发，叠加不同尺度的随机起伏。大尺度决定山谷的位置，小尺度刻出岩石边缘。每一层山都按远近着色，最远的山更接近天空的颜色。</p>
+          <p>三幅画使用同一套地形和人物坐标。生成后保存为本地 WebP，浏览器只做图层淡入淡出，手机不需要逐帧重算整座山。</p>
+        </details>
+        <details><summary><small>02</small>切到后台，计时器还准吗？<i></i></summary>
+          <p>浏览器可能降低后台标签页的刷新频率。如果每次回调只把数字减一，屏幕上的时间就会落后。Focus 记下本轮的截止时刻，每次重绘都用截止时刻减去当前时间，再把结果换算成秒。</p>
+          <p>可以试试：开始计时，切到别的标签页，十秒后再回来。页面恢复时会立即校正显示。</p>
+        </details>
+        <details><summary><small>03</small>把排序算法停在任意一步<i></i></summary>
+          <p>Sort Lab 用生成器把冒泡排序拆开。每次比较后，它交出一份数列快照和当前下标，等待下一次调用。单步按钮推进一次，自动播放则定期推进。</p>
+          <p>两种播放方式共用一份状态，所以暂停后可以接着单步执行。比较次数和交换次数分开记录：两个数次序正确时，只需要比较。</p>
+        </details>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell section">
+        <div class="kicker mono">04 &nbsp; / &nbsp; CONTACT</div>
+        <h2 id="contact-title">一起聊聊<span>？</span></h2>
+        <a class="git-link" href="https://github.com/fog25549808-crypto" target="_blank" rel="noopener noreferrer"><svg><use href="#git"/></svg>GitHub / fog<svg class="up-right"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><span>© 2026 唐伟</span><span class="mono" id="site-version">VERSION 2.0.0</span><a href="#home">回到顶部 ↑</a></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><span class="mono">FOG &nbsp; / &nbsp; PLAYGROUND</span><button class="close-dialog" aria-label="关闭项目演示"><svg><use href="#close"/></svg></button></div>
+    <h2 id="dialog-title"></h2><p id="dialog-intro"></p><div id="demo-content"></div>
+    <div class="dialog-foot mono">唐伟 &nbsp; / &nbsp; TANG WEI <span>ESC &nbsp; 关闭</span></div>
+  </dialog>
+  <dialog id="command-dialog" aria-labelledby="command-title">
+    <div class="dialog-head"><h2 id="command-title">快速跳转</h2><button class="close-dialog" aria-label="关闭命令面板"><svg><use href="#close"/></svg></button></div>
+    <input id="command-search" aria-label="搜索页面或作品" type="search" placeholder="搜索页面或作品…" autocomplete="off">
+    <div id="command-results"></div><p class="mono">TAB 切换 · ENTER 前往 · ESC 关闭</p>
+  </dialog>
+</body>
+</html>

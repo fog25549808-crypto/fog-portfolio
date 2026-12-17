@@ -1,0 +1,76 @@
+const {server,root,shots,chromium}=require('./test-arcade.cjs');
+const fs=require('fs'),path=require('path'),assert=require('assert');
+const {pathToFileURL}=require('url');
+(async()=>{
+  const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-unsafe-swiftshader']});
+  const results=[];
+  try{
+    // Generate real browser previews of both archived designs, not mockups.
+    for(const slug of ['orbit','skies']){
+      const context=await browser.newContext({viewport:{width:1440,height:900}});
+      await context.setOffline(true);
+      const page=await context.newPage(),errors=[];
+      page.on('pageerror',e=>errors.push(e.message));
+      await page.goto(pathToFileURL(path.join(root,'archive',slug,'index.html')).href);
+      await page.evaluate(()=>document.fonts.ready);
+      await page.waitForTimeout(900);
+      await page.screenshot({path:path.join(root,'assets','archive-'+slug+'.jpg'),quality:88});
+      assert.equal(errors.length,0,errors.join('\n'));
+      assert.equal(await page.locator('h1').count(),1);
+      assert(!(await page.locator('body').innerText()).includes('2026116040163'));
+      results.push({archive:slug,offline:true,pageErrors:errors});
+      await context.close();
+    }
+    await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
+    for(const mode of ['file','http'])for(const mobile of [false,true]){
+      const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},hasTouch:mobile,isMobile:mobile});
+      if(mode==='file')await context.setOffline(true);
+      const errors=[],external=[];
+      await context.route(/^https?:/,route=>{
+        if(new URL(route.request().url()).hostname==='127.0.0.1')return route.continue();
+        external.push(route.request().url());return route.abort();
+      });
+      const page=await context.newPage();
+      page.on('pageerror',e=>errors.push(e.message));
+      const url=mode==='file'?pathToFileURL(path.join(root,'index.html')).href:`http://127.0.0.1:${server.address().port}/`;
+      await page.goto(url);await page.waitForSelector('#print.ready');
+      await page.click('nav [data-panel=about]');
+      assert.equal((await page.locator('#about p').allTextContents()).join(''),'计算机科学与技术专业。这是我的第一个网站。');
+      await page.keyboard.press('Escape');
+      await page.click('nav [data-panel=work]');
+      assert.equal(await page.locator('.outtake-card').count(),2);
+      await page.locator('.work-outtakes').scrollIntoViewIfNeeded();
+      await page.waitForFunction(()=>[...document.querySelectorAll('.outtake-card img')].every(img=>img.complete&&img.naturalWidth>0));
+      const label=mode+'-'+(mobile?'mobile':'desktop');
+      await page.screenshot({path:path.join(shots,label+'-outtakes.jpg'),quality:90});
+      for(const slug of ['orbit','skies']){
+        const [popup]=await Promise.all([
+          page.waitForEvent('popup'),
+          page.locator(`.outtake-card[href="archive/${slug}/index.html"]`).click()
+        ]);
+        await popup.waitForLoadState();
+        assert(popup.url().endsWith('/archive/'+slug+'/index.html'));
+        assert.equal(await popup.locator('h1').count(),1);
+        await popup.close();
+      }
+      await page.locator('#work>form button').click();
+      assert.equal(await page.locator('#work').evaluate(el=>el.open),false);
+      await page.click('nav [data-panel=work]');
+      await page.click('#work-open-arcade');
+      assert(await page.locator('#arcade').isVisible());
+      assert.equal(await page.locator('#work').evaluate(el=>el.open),false);
+      assert(await page.evaluate(()=>window.__fogArcade.isPaused()));
+      await page.click('#arcade-close');
+      await page.waitForFunction(()=>document.activeElement.id==='open-arcade');
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'open-arcade');
+      assert.equal(external.length,0);
+      assert.equal(errors.length,0,errors.join('\n'));
+      results.push({label,archiveLinks:true,previewImages:true,workArcadeEntry:true,errors,external});
+      await context.close();
+    }
+  }finally{
+    fs.writeFileSync(path.join(shots,'portfolio-results.json'),JSON.stringify(results,null,2));
+    await browser.close();server.close();
+  }
+  console.log('Portfolio and archive checks passed',JSON.stringify(results));
+})().catch(e=>{console.error(e);process.exitCode=1});

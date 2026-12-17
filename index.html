@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#8d1b14">
+  <title>唐伟 Tang Wei — Fog · 个人作品集</title>
+  <link rel="stylesheet" href="assets/screen.css">
+  <link rel="stylesheet" href="assets/arcade.css">
+  <link rel="stylesheet" href="assets/portfolio.css">
+</head>
+<body>
+  <main id="stage">
+    <div id="print">
+      <img id="portrait" alt="米白色半调网点组成的明日香肖像" src="assets/ink.webp" draggable="false">
+      <canvas aria-hidden="true"></canvas>
+    </div>
+    <header>
+      <a class="brand" href="#stage" aria-label="Fog 首页">
+        <svg viewBox="-20 -20 40 40" fill="currentColor" aria-hidden="true">
+          <path id="ray" d="M-2.9 -19H2.9L1.7 -4.5H-1.7Z"/>
+          <use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(60)"/>
+          <use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(120)"/>
+          <use href="#ray" transform="rotate(150)"/><use href="#ray" transform="rotate(180)"/>
+          <use href="#ray" transform="rotate(210)"/><use href="#ray" transform="rotate(240)"/>
+          <use href="#ray" transform="rotate(270)"/><use href="#ray" transform="rotate(300)"/>
+          <use href="#ray" transform="rotate(330)"/>
+        </svg>Fog
+      </a>
+      <nav aria-label="个人作品集">
+        <a href="#stage" aria-current="page">首页</a>
+        <button data-panel="about">关于我</button>
+        <button data-panel="work">作品</button>
+      </nav>
+      <a class="github" href="https://github.com/fog25549808-crypto" target="_blank" rel="noreferrer">GitHub
+        <svg viewBox="0 0 16 16"><path d="M3 13 13 3M3 3H13V13"/></svg>
+      </a>
+    </header>
+    <h1 aria-label="Tang Wei">
+  <svg viewBox="0 0 432 258" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 4h100v50H73v200H27V54H0Z"/>
+    <path fill-rule="evenodd" d="M117 4h64l29 250h-46l-3-50h-26l-4 50H88ZM148 46l-10 119h20Z"/>
+    <path d="M213 4h39l24 114V4h38v250h-39l-24-115v115h-38Z"/>
+    <path d="M432 98h-45V65q0-23-10-23t-10 23v127q0 24 10 24t11-24v-34h-11v-38h55v134h-29l-6-17q-10 21-31 21-44 0-44-66V69Q322 0 377 0t55 69Z"/>
+  </svg>
+  <svg viewBox="0 0 377 258" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0h50l10 140L72 0h52l11 140L147 0h50l-29 258h-59L98 119 87 258H28Z"/>
+    <path d="M204 0h94v51h-46v49h43v48h-43v59h50v51h-98ZM309 0h68v258h-68Z"/>
+  </svg>
+</h1>
+<div class="name">
+  <strong>唐伟</strong>
+  <div lang="en">Creative<br>Developer<i></i></div>
+  <p>计算机科学与技术</p>
+</div>
+
+<footer>
+  <span lang="en">PORTFOLIO &nbsp;/&nbsp; 2026</span>
+  <span class="gesture"><span class="desktop">移动鼠标，拨动粒子</span><span class="mobile">滑动画像，拨动粒子</span></span>
+  <div class="controls">
+<button id="open-arcade" type="button" aria-label="打开游戏厅" aria-haspopup="dialog" aria-controls="arcade">
+      <svg viewBox="0 0 28 24" aria-hidden="true"><path d="M8 5h12q3 0 4 4l2 9q0 3-3 2l-5-4h-8l-5 4q-3 1-3-2l2-9q1-4 4-4ZM8 8v7M4.5 11.5h7M19 9v1M22 12v1"/></svg>游戏厅</button>
+    <button id="replay" aria-label="重播肖像自转" title="重播肖像自转">
+      <svg viewBox="0 0 24 24"><path d="M3.6 10A8.5 8.5 0 1 1 5 17M3.5 3.8v6.4h6.3"/></svg>
+    </button>
+    <button id="pause" title="暂停动效" aria-label="暂停动效" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</footer>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="knockout" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+    <feColorMatrix values="0 0 0 0 .56  0 0 0 0 .10  0 0 0 0 .074  0 0 0 100 0"/>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</svg>
+</main>
+<dialog id="arcade" aria-labelledby="arcade-title">
+  <section class="arcade-room">
+    <div class="arcade-top">
+      <div class="arcade-wordmark"><span aria-hidden="true">✳</span><div><small>FOG / PLAY ROOM</small><h2 id="arcade-title">游戏厅<span>五种玩法，一次小憩。</span></h2></div></div>
+      <button id="arcade-close" type="button" autofocus aria-label="关闭游戏厅，返回首页">返回首页 <span aria-hidden="true">×</span></button>
+    </div>
+    <div class="arcade-layout">
+      <aside class="arcade-selection" aria-label="选择游戏">
+        <div class="arcade-index"><span>选择一局</span><span>01 — 05</span></div>
+        <div class="arcade-cards"><article class="arcade-card">
+      <button type="button" data-game="2048" aria-pressed="false"><small><span>01 / 数字合并</span></small><strong>2048</strong><p>滑动数字方块，将相同数字合并到 2048。</p></button></article>
+<article class="arcade-card">
+      <button type="button" data-game="packabunchas" aria-pressed="false"><small><span>02 / 彩块拼图</span></small><strong>PACKABUNCHAS</strong><p>拖拽、旋转彩色块，装下每一位太空旅客。</p></button></article>
+<article class="arcade-card">
+      <button type="button" data-game="black-hole-square" aria-pressed="false"><small><span>03 / 方块解谜</span></small><strong>Black Hole Square</strong><p>点按方块清理宇宙，寻找恰好的解谜顺序。</p></button></article>
+<article class="arcade-card">
+      <button type="button" data-game="shuttledeck" aria-pressed="false"><small><span>04 / 跑酷 × 卡组</span></small><strong>SHUTTLEDECK</strong><p>驾驶飞船，在跑酷旅途中构筑你的卡牌组。</p></button></article>
+<article class="arcade-card">
+      <button type="button" data-game="space-garden" aria-pressed="false"><small><span>05 / 太空漫步</span></small><strong>Space Garden</strong><p>漫游星系，为沉睡的星球带回生机。</p></button></article></div>
+        <p class="arcade-side-note">点击游戏后才加载。切换或离开会结束当前局；已保存的记录由各游戏管理。</p>
+      </aside>
+      <section class="arcade-stage" aria-label="游戏舞台">
+        <div class="arcade-stage-bar"><div><strong id="arcade-current">等待投币？不用。</strong><p id="arcade-instructions">选择左侧游戏，即刻开始。声音由游戏内操作触发。</p></div><span class="arcade-status" aria-live="polite" id="arcade-status">READY</span></div>
+        <div id="arcade-mount">
+          <div id="arcade-welcome" class="arcade-placeholder"><span class="arcade-emblem" aria-hidden="true">✳</span><small>TAKE A LITTLE BREAK</small><h3>代码之外，<br>也有好玩的宇宙。</h3><p>五种玩法，已全部收进本地。<br>挑选一个喜欢的，开始这一局。</p><span class="arcade-ticket">5 GAMES &nbsp; / &nbsp; PICK YOUR PLAY</span></div>
+        </div>
+      </section>
+    </div>
+  </section>
+</dialog>
+
+  <dialog id="about" aria-labelledby="about-title">
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+    <small>01 / ABOUT</small>
+    <h2 id="about-title">你好，我是唐伟。</h2>
+    <p>计算机科学与技术专业。</p>
+    <p>这是我的第一个网站。</p>
+  </dialog>
+  <dialog id="work" aria-labelledby="work-title">
+    <form method="dialog"><button aria-label="关闭">×</button></form>
+    <small>02 / SELECTED WORK</small>
+    <h2 id="work-title">从第一个网站开始。</h2>
+    <p class="work-intro">一次从页面、交互到完整体验的尝试，也留下那些中途转弯的想法。</p>
+    <section class="work-entry">
+      <small>01 / WEBSITE</small><h3>Fog · 个人作品集</h3>
+      <p>我的第一个网站。以红底、巨字与印刷网点组织首页，将个人介绍、作品和游戏厅收进同一个空间。</p>
+    </section>
+    <section class="work-entry">
+      <small>02 / INTERACTION</small><h3>粒子肖像</h3>
+      <p>逆时针自转的肖像，配合随鼠标与触屏拨动、散开再聚合的粒子。</p>
+      <button class="more" id="experience">重新体验 ↗</button>
+    </section>
+    <section class="work-entry">
+      <small>03 / ARCADE INTEGRATION</small><h3>游戏厅</h3>
+      <p>为五款小游戏设计统一入口、全屏外壳和切换体验，完成离线集成与主视觉暂停联动。这里展示的是站点集成与界面设计，游戏本体并非我的原创。</p>
+      <button class="more" id="work-open-arcade">进入游戏厅 ↗</button>
+    </section>
+    <section class="work-outtakes" aria-labelledby="outtakes-title">
+      <small>INTERLUDE / 设计小插曲</small>
+      <h3 id="outtakes-title">没有选中的路，也留一页。</h3>
+      <p>定稿之前的两次网页尝试。它们不是另外两个独立项目，而是这个网站的早期版本。</p>
+      <div class="outtake-grid">
+        <a class="outtake-card" href="archive/orbit/index.html" target="_blank" rel="noopener">
+          <img src="assets/archive-orbit.jpg" alt="第一版轨道图形网页预览" loading="lazy" width="1440" height="900">
+          <span><small>DRAFT 01 / 轨道初稿</small><strong>把好奇心写成网页。</strong><em>打开早期版本 ↗</em></span>
+        </a>
+        <a class="outtake-card" href="archive/skies/index.html" target="_blank" rel="noopener">
+          <img src="assets/archive-skies.jpg" alt="第二版日食天空网页预览" loading="lazy" width="1440" height="900">
+          <span><small>DRAFT 02 / 天空实验</small><strong>从日食走向星环与极光。</strong><em>打开早期版本 ↗</em></span>
+        </a>
+      </div>
+    </section>
+  </dialog>
+  <script src="assets/shading.js"></script>
+<script src="assets/sculpt.js"></script>
+<script src="assets/spin.js"></script>
+<script src="assets/motion.js"></script>
+  <script src="assets/arcade.js"></script>
+  <script src="assets/portfolio.js"></script>
+</body>
+</html>

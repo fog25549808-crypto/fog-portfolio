@@ -1,0 +1,44 @@
+[
+  {
+    "archive": "orbit",
+    "offline": true,
+    "pageErrors": []
+  },
+  {
+    "archive": "skies",
+    "offline": true,
+    "pageErrors": []
+  },
+  {
+    "label": "file-desktop",
+    "archiveLinks": true,
+    "previewImages": true,
+    "workArcadeEntry": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "label": "file-mobile",
+    "archiveLinks": true,
+    "previewImages": true,
+    "workArcadeEntry": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "label": "http-desktop",
+    "archiveLinks": true,
+    "previewImages": true,
+    "workArcadeEntry": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "label": "http-mobile",
+    "archiveLinks": true,
+    "previewImages": true,
+    "workArcadeEntry": true,
+    "errors": [],
+    "external": []
+  }
+]
